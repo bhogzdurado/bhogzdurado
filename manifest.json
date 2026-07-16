@@ -1,0 +1,31 @@
+{
+  "name": "eyeQRental - Rent Monitoring",
+  "short_name": "eyeQRental",
+  "description": "Monitor monthly, daily, or hourly rent for offices, rooms, bedspaces and more.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a1a2e",
+  "theme_color": "#16213e",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "finance", "productivity"],
+  "shortcuts": [
+    {
+      "name": "Dashboard",
+      "url": "/?page=dashboard",
+      "description": "View rental dashboard"
+    },
+    {
+      "name": "New Billing",
+      "url": "/?page=billing",
+      "description": "Generate new billing"
+    }
+  ]
+}
